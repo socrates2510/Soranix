@@ -1,0 +1,27 @@
+{
+  "appId": "app.soranix.android",
+  "appName": "Soranix",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "server": {
+    "hostname": "127.0.0.1:8888",
+    "androidScheme": "http"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "webContentsDebuggingEnabled": true
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": false
+    },
+    "CapacitorCookies": {
+      "enabled": false
+    },
+    "SystemBars": {
+      "style": "DARK",
+      "insetsHandling": "disable"
+    }
+  },
+  "loggingBehavior": "none"
+}

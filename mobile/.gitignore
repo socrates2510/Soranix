@@ -1,0 +1,6 @@
+# built from the desktop files by build.mjs
+www/
+gen/
+Soranix.apk
+node_modules/
+.npmrc

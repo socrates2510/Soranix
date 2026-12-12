@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Soranix</string>
+    <string name="title_activity_main">Soranix</string>
+    <string name="package_name">app.soranix.android</string>
+    <string name="custom_url_scheme">app.soranix.android</string>
+</resources>

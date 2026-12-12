@@ -1,0 +1,22 @@
+{
+  "name": "soranix-android",
+  "private": true,
+  "license": "MIT",
+  "description": "Soranix for Android: the desktop player's page in a Capacitor shell, with a native bridge in place of Electron",
+  "scripts": {
+    "build": "node build.mjs",
+    "apk": "sh apk.sh"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "@noble/hashes": "^2.5.0",
+    "buffer": "^6.0.3",
+    "esbuild": "^0.28.2",
+    "eslint": "^8.57.1",
+    "path-browserify": "^1.0.1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1"
+  }
+}
